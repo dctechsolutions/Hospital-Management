@@ -1,0 +1,6 @@
+{
+  "name": "Yasmeen Maternity & Medical Center HMS",
+  "description": "Comprehensive Hospital Management System for Yasmeen Maternity and Medical Center, Lahore. Features OPD, Maternity EHR, Batch-wise Pharmacy Inventory & POS, Inpatient/Outpatient Billing, Laboratory, Expenses, Audit Trails, Backup/Restore, and standalone PHP/MySQL XAMPP production package.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

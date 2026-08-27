@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-urdu: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', 'Urdu Typesetting', 'Nafees', 'Segoe UI', Tahoma, Arial, sans-serif;
+  }
+
+  [dir="rtl"] {
+    font-family: var(--font-urdu);
+    letter-spacing: 0px;
+  }
+
+  [dir="rtl"] input,
+  [dir="rtl"] textarea,
+  [dir="rtl"] select {
+    text-align: right;
+  }
+
+  [dir="rtl"] input[type="number"],
+  [dir="rtl"] .font-mono {
+    direction: ltr;
+    text-align: left;
+  }
+}
+
+/* Printing styles for physical Windows Printers (A4 & Thermal POS Receipts) */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm 15mm 15mm 15mm;
+  }
+
+  /* Thermal Receipt Specific Class */
+  .thermal-receipt-page {
+    width: 80mm !important;
+    max-width: 80mm !important;
+    margin: 0 auto !important;
+    padding: 4mm !important;
+    font-size: 11px !important;
+  }
+
+  /* Hide navigation, buttons, scrollbars, headers */
+  #app-navbar,
+  #app-sidebar,
+  .no-print,
+  button,
+  .modal-backdrop,
+  input[type="button"],
+  input[type="submit"] {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 12pt;
+    line-height: 1.4;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-page-break {
+    page-break-before: always;
+  }
+
+  .print-card {
+    border: 1px solid #999999 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+  }
+
+  /* Keep table borders crisp */
+  table {
+    border-collapse: collapse !important;
+    width: 100% !important;
+  }
+
+  table, th, td {
+    border-color: #333333 !important;
+  }
+
+  th {
+    background-color: #f0f0f0 !important;
+    color: #000000 !important;
+  }
+}
